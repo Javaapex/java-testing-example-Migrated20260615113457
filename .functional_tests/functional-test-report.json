@@ -1,0 +1,69 @@
+{
+  "jobId": "default",
+  "status": "generated",
+  "applicationProfile": {
+    "applicationType": "UNKNOWN",
+    "frameworkSignals": {
+      "springBoot": false,
+      "restController": false,
+      "mvcController": false,
+      "uiFramework": null,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": ""
+    },
+    "recommendedFunctionalTools": [
+      "MANUAL_REVIEW"
+    ],
+    "endpoints": [],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": false,
+      "defaultPort": 8080,
+      "allocatedPort": 54366,
+      "baseUrl": "http://localhost:54366"
+    }
+  },
+  "testPlan": {
+    "strategy": "template_rendered_from_project_profile",
+    "planning": {
+      "mode": "deterministic_profile",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v1",
+      "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": []
+  },
+  "generatedFiles": [],
+  "runtime": {
+    "status": "generated",
+    "executionMode": "managed_runtime",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=54366",
+    "runnerCommands": [],
+    "baseUrl": "http://localhost:54366",
+    "containerBaseUrl": "http://host.docker.internal:54366",
+    "message": "Functional test scripts generated. This project type does not require an external app runtime."
+  },
+  "execution": {
+    "status": "skipped",
+    "message": "Functional test execution skipped because the application type needs manual review.",
+    "startup": {},
+    "runners": [],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0
+  },
+  "executionDetails": {
+    "status": "skipped",
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "message": "Functional test execution skipped because the application type needs manual review.",
+    "runners": []
+  }
+}

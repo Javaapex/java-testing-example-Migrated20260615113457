@@ -1,0 +1,12 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": []
+}

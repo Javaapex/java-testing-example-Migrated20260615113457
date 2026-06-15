@@ -1,0 +1,23 @@
+{
+  "applicationType": "UNKNOWN",
+  "frameworkSignals": {
+    "springBoot": false,
+    "restController": false,
+    "mvcController": false,
+    "uiFramework": null,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": ""
+  },
+  "recommendedFunctionalTools": [
+    "MANUAL_REVIEW"
+  ],
+  "endpoints": [],
+  "uiRoutes": [],
+  "runtime": {
+    "requiresServerStartup": false,
+    "defaultPort": 8080,
+    "allocatedPort": 54366,
+    "baseUrl": "http://localhost:54366"
+  }
+}
